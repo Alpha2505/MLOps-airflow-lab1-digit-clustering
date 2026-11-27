@@ -27,7 +27,7 @@ This lab is based on the course's Airflow Lab 1, which runs a K-Means clustering
 ├── tests/                        pytest tests
 ├── working_data/                 run outputs (runs/ is git-ignored)
 ├── docker-compose.yaml           Airflow's official compose file with the lab's changes
-├── setup.sh                      downloads docker-compose.yaml and prepares .env
+├── setup.sh                      prepares docker-compose.yaml and .env
 ├── requirements.txt              for running tests locally
 └── README.md
 ```
@@ -37,7 +37,7 @@ This lab is based on the course's Airflow Lab 1, which runs a K-Means clustering
 Docker Desktop must be running, with at least 4 GB of memory (8 GB is better).
 
 ```bash
-bash setup.sh                    # downloads docker-compose.yaml and applies the lab's changes
+bash setup.sh                    # applies the lab's changes to docker-compose.yaml and writes .env
 docker compose up airflow-init   # first time only
 ```
 
@@ -98,12 +98,9 @@ new_sample_predictions.csv   preprocessor.pkl   raw.csv   report.json
 
 ![Grid view](assets/grid_view.png)
 
-<!-- Add these once the screenshots are in assets/:
-
 **`write_report` log**
 
 ![Report log](assets/report_log.png)
--->
 
 ## Tests
 

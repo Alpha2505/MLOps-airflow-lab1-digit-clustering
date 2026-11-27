@@ -100,10 +100,6 @@ new_sample_predictions.csv   preprocessor.pkl   raw.csv   report.json
 
 <!-- Add these once the screenshots are in assets/:
 
-**Trigger form with run parameters**
-
-![Trigger parameters](assets/trigger_params.png)
-
 **`write_report` log**
 
 ![Report log](assets/report_log.png)

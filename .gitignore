@@ -1,0 +1,11 @@
+.env
+logs/
+plugins/
+config/
+working_data/runs/
+__pycache__/
+*.pyc
+.pytest_cache/
+airflow_lab1_env/
+.venv/
+.DS_Store

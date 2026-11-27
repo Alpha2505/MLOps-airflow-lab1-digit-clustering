@@ -1,0 +1,6 @@
+# For running the task functions and tests on your own machine.
+# Airflow itself runs in Docker (see README), so it isn't needed here.
+pandas
+numpy
+scikit-learn
+pytest
